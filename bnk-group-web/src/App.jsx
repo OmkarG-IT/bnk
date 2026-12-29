@@ -14,7 +14,7 @@ import './App.css';
 const INITIAL_ENQUIRIES = [
   {
     id: 'ENQ-101',
-    fullName: 'Rahul Deshmukh',
+    fullName: 'Rahul Gaikwad',
     mobile: '9822011223',
     email: 'rahul@example.com',
     businessDivision: 'BNK Realty',
